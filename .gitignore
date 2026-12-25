@@ -1,0 +1,9 @@
+# Full-size photos: kept on this computer only (see shrink-images.sh)
+originals/
+shrink-images.sh
+
+# Not used by the site
+script.js
+
+# Mac system files
+.DS_Store
