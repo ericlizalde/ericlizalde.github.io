@@ -35,6 +35,13 @@
         if (name === current || (current === "home" && name === "index")) a.classList.add("active");
     });
 
+    // On phones the menu scrolls sideways: bring the current page into view
+    const activeLink = document.querySelector("nav a.active");
+    const navBar = document.querySelector("nav");
+    if (activeLink && navBar && navBar.scrollWidth > navBar.clientWidth) {
+        navBar.scrollLeft = activeLink.offsetLeft - navBar.offsetLeft - 20;
+    }
+
 
     // ---------- Gravitational-wave background ----------
 

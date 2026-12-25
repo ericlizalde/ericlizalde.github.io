@@ -1294,6 +1294,42 @@ footer {
 
 @media (max-width: 800px) {
 
+    /* Menu: swipe sideways to see all pages */
+    .nav-container {
+        gap: 16px;
+    }
+
+    .logo {
+        flex-shrink: 0;
+    }
+
+    nav {
+        min-width: 0;
+        overflow-x: auto;
+        white-space: nowrap;
+        gap: 22px;
+        padding: 10px 24px 10px 0;
+        scrollbar-width: none;                     /* hide scrollbar (Firefox) */
+        -webkit-overflow-scrolling: touch;
+
+        /* fade the right edge as a hint that there is more */
+        -webkit-mask-image: linear-gradient(to right, black 85%, transparent);
+        mask-image: linear-gradient(to right, black 85%, transparent);
+    }
+
+    nav::-webkit-scrollbar {
+        display: none;                             /* hide scrollbar (Safari/Chrome) */
+    }
+
+    nav a {
+        flex-shrink: 0;
+        font-size: 0.9rem;
+    }
+
+    nav a::after {
+        bottom: 4px;
+    }
+
     .page {
         padding-left: 20px;
         padding-right: 20px;
