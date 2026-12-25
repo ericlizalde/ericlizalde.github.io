@@ -136,6 +136,7 @@ body[data-page="about"]        { --accent: #16a34a; --accent-dark: #15803d; }
 .logo {
     font-weight: 600;
     font-size: 1.05rem;
+    white-space: nowrap;
 }
 
 nav {
